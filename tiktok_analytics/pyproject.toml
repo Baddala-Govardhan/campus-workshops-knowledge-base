@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiktok-analytics"
+version = "0.1.0"
+description = "TikTok influencer data collection and analysis with Azure AI"
+authors = [{ name = "Your Name" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0,<0.28",
+    "pydantic>=2.6.0,<3.0",
+    "python-dotenv>=1.0.0,<2.0",
+    "tenacity>=8.2.0,<9.0",
+    "openai>=1.43.0,<2.0",
+    "numpy>=1.26.0,<3.0",
+    "pandas>=2.2.0,<3.0",
+]
+
+[project.scripts]
+tiktok-report = "tiktok_analytics.pipeline.run:main"
