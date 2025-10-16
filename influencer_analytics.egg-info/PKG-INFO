@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: influencer-analytics
+Version: 0.1.0
+Summary: Influencer analytics toolkit: TikTok data collection and Azure AI NLP
+Author-email: Project <dev@example.com>
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.32.0
+Requires-Dist: beautifulsoup4>=4.12.3
+Requires-Dist: lxml>=5.2.1
+Requires-Dist: pydantic>=2.8.2
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: openai>=1.51.0
+
+# campus-workshops-knowledge-base
+
+Knowledge Base for Campus Workshops
+
+# What we'll be doing today?
+
+We'll build a simple todo app and deploy the database and backend on the cloud. We'll be using Python & Flask framework to build the backend, React JS to build the frontend, PostgreSQL for the database and finally Heroku to deploy our finished database and backend on the cloud.
