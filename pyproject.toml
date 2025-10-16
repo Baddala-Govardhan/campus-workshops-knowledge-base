@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "influencer-analytics"
+version = "0.1.0"
+description = "Influencer analytics toolkit: TikTok data collection and Azure AI NLP"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Project", email = "dev@example.com" }]
+dependencies = [
+  "requests>=2.32.0",
+  "beautifulsoup4>=4.12.3",
+  "lxml>=5.2.1",
+  "pydantic>=2.8.2",
+  "python-dotenv>=1.0.1",
+  "openai>=1.51.0",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["influencer_analytics*"]
